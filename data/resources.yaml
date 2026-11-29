@@ -4,7 +4,7 @@
 # New entries must follow the verification process in CONTRIBUTING.md; unverified entries are not accepted
 
 version: 1
-updated_at: 2026-10-09
+updated_at: 2026-11-29
 
 resources:
   - id: arxiv
@@ -119,7 +119,7 @@ resources:
       verified_by: maintainer
       evidence: 官方域名，长期稳定；由自由软件基金会维护
     tags: [gnu, free-software, open-source]
-    status: active
+    status: degraded
 
   - id: pypi
     name: PyPI
@@ -462,7 +462,7 @@ resources:
       verified_by: maintainer
       evidence: 官方域名，长期稳定；非营利组织运营
     tags: [ebooks, public-domain]
-    status: active
+    status: degraded
 
   - id: openlibrary
     name: Open Library
