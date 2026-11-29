@@ -119,7 +119,7 @@ resources:
       verified_by: maintainer
       evidence: 官方域名，长期稳定；由自由软件基金会维护
     tags: [gnu, free-software, open-source]
-    status: degraded
+    status: active
 
   - id: pypi
     name: PyPI
